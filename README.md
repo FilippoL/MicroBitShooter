@@ -13,7 +13,7 @@ Flash `shooter_final.py` to a micro:bit with the [micro:bit Python editor](https
 
 ## Status
 
-Finished 2017 experiment, not maintained.
+Old, finished experiment from 2017, not maintained.
 
 ## License
 
